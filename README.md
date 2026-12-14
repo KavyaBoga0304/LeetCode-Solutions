@@ -23,5 +23,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0029-divide-two-integers](https://github.com/KavyaBoga0304/LeetCode-Solutions/tree/master/0029-divide-two-integers) |
 | [0260-single-number-iii](https://github.com/KavyaBoga0304/LeetCode-Solutions/tree/master/0260-single-number-iii) |
+## Math
+|  |
+| ------- |
+| [0029-divide-two-integers](https://github.com/KavyaBoga0304/LeetCode-Solutions/tree/master/0029-divide-two-integers) |
 <!---LeetCode Topics End-->
