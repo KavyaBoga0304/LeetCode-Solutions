@@ -1,26 +1,22 @@
 class Solution {
     public int[] singleNumber(int[] nums) {
-        Map<Integer,Integer> map = new HashMap<>();
-        List<Integer> list = new ArrayList<>();
-        for(int i=0;i<nums.length;i++){
-            if(map.containsKey(nums[i])){
-                map.put(nums[i],map.get(nums[i])+1);
-            }
-            else{
-                map.put(nums[i],1);
-            }
+        int xor = 0;
+      for(int i=0;i<nums.length;i++){
+        xor = xor ^ nums[i];
+      }
+       int rightmost = xor&(xor-1)^xor;
+       int b1 = 0,b2 = 0;
+       for(int i=0;i<nums.length;i++){
+        if((nums[i]&rightmost) !=0){
+            b1= b1^nums[i];
         }
-        for(int ele: map.keySet()){
-            if(map.get(ele)==1){
-                list.add(ele);
-            }
+        else{
+            b2 = b2^nums[i];
         }
-        int[] res = new int[list.size()];
-        int k = 0;
-        for(int num: list){
-            res[k++]=num;
-
-        }
-        return res;
+       }
+     int[] res = new int[2];
+     res[0] = b1;
+     res[1] = b2;
+     return res;
     }
 }
