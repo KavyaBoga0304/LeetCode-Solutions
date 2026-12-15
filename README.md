@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0029-divide-two-integers](https://github.com/KavyaBoga0304/LeetCode-Solutions/tree/master/0029-divide-two-integers) |
 | [0260-single-number-iii](https://github.com/KavyaBoga0304/LeetCode-Solutions/tree/master/0260-single-number-iii) |
 | [0338-counting-bits](https://github.com/KavyaBoga0304/LeetCode-Solutions/tree/master/0338-counting-bits) |
+| [0461-hamming-distance](https://github.com/KavyaBoga0304/LeetCode-Solutions/tree/master/0461-hamming-distance) |
 ## Math
 |  |
 | ------- |
