@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0240-search-a-2d-matrix-ii](https://github.com/KavyaBoga0304/LeetCode-Solutions/tree/master/0240-search-a-2d-matrix-ii) |
 | [0260-single-number-iii](https://github.com/KavyaBoga0304/LeetCode-Solutions/tree/master/0260-single-number-iii) |
 | [0477-total-hamming-distance](https://github.com/KavyaBoga0304/LeetCode-Solutions/tree/master/0477-total-hamming-distance) |
+| [0832-flipping-an-image](https://github.com/KavyaBoga0304/LeetCode-Solutions/tree/master/0832-flipping-an-image) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/KavyaBoga0304/LeetCode-Solutions/tree/master/1863-sum-of-all-subset-xor-totals) |
 ## Binary Search
 |  |
@@ -23,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0240-search-a-2d-matrix-ii](https://github.com/KavyaBoga0304/LeetCode-Solutions/tree/master/0240-search-a-2d-matrix-ii) |
+| [0832-flipping-an-image](https://github.com/KavyaBoga0304/LeetCode-Solutions/tree/master/0832-flipping-an-image) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -33,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0405-convert-a-number-to-hexadecimal](https://github.com/KavyaBoga0304/LeetCode-Solutions/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [0461-hamming-distance](https://github.com/KavyaBoga0304/LeetCode-Solutions/tree/master/0461-hamming-distance) |
 | [0477-total-hamming-distance](https://github.com/KavyaBoga0304/LeetCode-Solutions/tree/master/0477-total-hamming-distance) |
+| [0832-flipping-an-image](https://github.com/KavyaBoga0304/LeetCode-Solutions/tree/master/0832-flipping-an-image) |
 | [1486-xor-operation-in-an-array](https://github.com/KavyaBoga0304/LeetCode-Solutions/tree/master/1486-xor-operation-in-an-array) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/KavyaBoga0304/LeetCode-Solutions/tree/master/1863-sum-of-all-subset-xor-totals) |
 | [2595-number-of-even-and-odd-bits](https://github.com/KavyaBoga0304/LeetCode-Solutions/tree/master/2595-number-of-even-and-odd-bits) |
@@ -65,4 +68,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/KavyaBoga0304/LeetCode-Solutions/tree/master/1863-sum-of-all-subset-xor-totals) |
+## Two Pointers
+|  |
+| ------- |
+| [0832-flipping-an-image](https://github.com/KavyaBoga0304/LeetCode-Solutions/tree/master/0832-flipping-an-image) |
+## Simulation
+|  |
+| ------- |
+| [0832-flipping-an-image](https://github.com/KavyaBoga0304/LeetCode-Solutions/tree/master/0832-flipping-an-image) |
 <!---LeetCode Topics End-->
