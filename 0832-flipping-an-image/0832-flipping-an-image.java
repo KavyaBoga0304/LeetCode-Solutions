@@ -14,12 +14,7 @@ class Solution {
         }
         for(int i=0;i<n;i++){
             for(int j=0;j<n;j++){
-                if(image[i][j]==0){
-                    image[i][j]=1;
-                }
-                else{
-                    image[i][j]=0;
-                }
+               image[i][j]= image[i][j]^1;
             }
         }
         return image;
