@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0477-total-hamming-distance](https://github.com/KavyaBoga0304/LeetCode-Solutions/tree/master/0477-total-hamming-distance) |
 | [1486-xor-operation-in-an-array](https://github.com/KavyaBoga0304/LeetCode-Solutions/tree/master/1486-xor-operation-in-an-array) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/KavyaBoga0304/LeetCode-Solutions/tree/master/1863-sum-of-all-subset-xor-totals) |
+| [2119-a-number-after-a-double-reversal](https://github.com/KavyaBoga0304/LeetCode-Solutions/tree/master/2119-a-number-after-a-double-reversal) |
 ## Dynamic Programming
 |  |
 | ------- |
