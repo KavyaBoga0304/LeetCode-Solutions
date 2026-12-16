@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0190-reverse-bits](https://github.com/KavyaBoga0304/LeetCode-Solutions/tree/master/0190-reverse-bits) |
 | [0260-single-number-iii](https://github.com/KavyaBoga0304/LeetCode-Solutions/tree/master/0260-single-number-iii) |
 | [0338-counting-bits](https://github.com/KavyaBoga0304/LeetCode-Solutions/tree/master/0338-counting-bits) |
+| [0389-find-the-difference](https://github.com/KavyaBoga0304/LeetCode-Solutions/tree/master/0389-find-the-difference) |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/KavyaBoga0304/LeetCode-Solutions/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [0461-hamming-distance](https://github.com/KavyaBoga0304/LeetCode-Solutions/tree/master/0461-hamming-distance) |
 | [0477-total-hamming-distance](https://github.com/KavyaBoga0304/LeetCode-Solutions/tree/master/0477-total-hamming-distance) |
@@ -55,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0389-find-the-difference](https://github.com/KavyaBoga0304/LeetCode-Solutions/tree/master/0389-find-the-difference) |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/KavyaBoga0304/LeetCode-Solutions/tree/master/0405-convert-a-number-to-hexadecimal) |
 ## Backtracking
 |  |
@@ -76,4 +78,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0832-flipping-an-image](https://github.com/KavyaBoga0304/LeetCode-Solutions/tree/master/0832-flipping-an-image) |
+## Hash Table
+|  |
+| ------- |
+| [0389-find-the-difference](https://github.com/KavyaBoga0304/LeetCode-Solutions/tree/master/0389-find-the-difference) |
+## Sorting
+|  |
+| ------- |
+| [0389-find-the-difference](https://github.com/KavyaBoga0304/LeetCode-Solutions/tree/master/0389-find-the-difference) |
 <!---LeetCode Topics End-->
