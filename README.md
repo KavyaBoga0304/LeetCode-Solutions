@@ -41,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0693-binary-number-with-alternating-bits](https://github.com/KavyaBoga0304/LeetCode-Solutions/tree/master/0693-binary-number-with-alternating-bits) |
 | [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/KavyaBoga0304/LeetCode-Solutions/tree/master/0762-prime-number-of-set-bits-in-binary-representation) |
 | [0832-flipping-an-image](https://github.com/KavyaBoga0304/LeetCode-Solutions/tree/master/0832-flipping-an-image) |
+| [0868-binary-gap](https://github.com/KavyaBoga0304/LeetCode-Solutions/tree/master/0868-binary-gap) |
 | [1486-xor-operation-in-an-array](https://github.com/KavyaBoga0304/LeetCode-Solutions/tree/master/1486-xor-operation-in-an-array) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/KavyaBoga0304/LeetCode-Solutions/tree/master/1863-sum-of-all-subset-xor-totals) |
 | [2595-number-of-even-and-odd-bits](https://github.com/KavyaBoga0304/LeetCode-Solutions/tree/master/2595-number-of-even-and-odd-bits) |
