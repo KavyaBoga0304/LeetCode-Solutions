@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0645-set-mismatch](https://github.com/KavyaBoga0304/LeetCode-Solutions/tree/master/0645-set-mismatch) |
 | [0832-flipping-an-image](https://github.com/KavyaBoga0304/LeetCode-Solutions/tree/master/0832-flipping-an-image) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/KavyaBoga0304/LeetCode-Solutions/tree/master/1863-sum-of-all-subset-xor-totals) |
+| [3688-bitwise-or-of-even-numbers-in-an-array](https://github.com/KavyaBoga0304/LeetCode-Solutions/tree/master/3688-bitwise-or-of-even-numbers-in-an-array) |
 ## Binary Search
 |  |
 | ------- |
@@ -46,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1486-xor-operation-in-an-array](https://github.com/KavyaBoga0304/LeetCode-Solutions/tree/master/1486-xor-operation-in-an-array) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/KavyaBoga0304/LeetCode-Solutions/tree/master/1863-sum-of-all-subset-xor-totals) |
 | [2595-number-of-even-and-odd-bits](https://github.com/KavyaBoga0304/LeetCode-Solutions/tree/master/2595-number-of-even-and-odd-bits) |
+| [3688-bitwise-or-of-even-numbers-in-an-array](https://github.com/KavyaBoga0304/LeetCode-Solutions/tree/master/3688-bitwise-or-of-even-numbers-in-an-array) |
 ## Math
 |  |
 | ------- |
@@ -85,6 +87,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0832-flipping-an-image](https://github.com/KavyaBoga0304/LeetCode-Solutions/tree/master/0832-flipping-an-image) |
+| [3688-bitwise-or-of-even-numbers-in-an-array](https://github.com/KavyaBoga0304/LeetCode-Solutions/tree/master/3688-bitwise-or-of-even-numbers-in-an-array) |
 ## Hash Table
 |  |
 | ------- |
