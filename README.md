@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1572-matrix-diagonal-sum](https://github.com/KavyaBoga0304/LeetCode-Solutions/tree/master/1572-matrix-diagonal-sum) |
 | [1582-special-positions-in-a-binary-matrix](https://github.com/KavyaBoga0304/LeetCode-Solutions/tree/master/1582-special-positions-in-a-binary-matrix) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/KavyaBoga0304/LeetCode-Solutions/tree/master/1863-sum-of-all-subset-xor-totals) |
+| [2643-row-with-maximum-ones](https://github.com/KavyaBoga0304/LeetCode-Solutions/tree/master/2643-row-with-maximum-ones) |
 | [3688-bitwise-or-of-even-numbers-in-an-array](https://github.com/KavyaBoga0304/LeetCode-Solutions/tree/master/3688-bitwise-or-of-even-numbers-in-an-array) |
 ## Binary Search
 |  |
@@ -32,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0832-flipping-an-image](https://github.com/KavyaBoga0304/LeetCode-Solutions/tree/master/0832-flipping-an-image) |
 | [1572-matrix-diagonal-sum](https://github.com/KavyaBoga0304/LeetCode-Solutions/tree/master/1572-matrix-diagonal-sum) |
 | [1582-special-positions-in-a-binary-matrix](https://github.com/KavyaBoga0304/LeetCode-Solutions/tree/master/1582-special-positions-in-a-binary-matrix) |
+| [2643-row-with-maximum-ones](https://github.com/KavyaBoga0304/LeetCode-Solutions/tree/master/2643-row-with-maximum-ones) |
 ## Bit Manipulation
 |  |
 | ------- |
