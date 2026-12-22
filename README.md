@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1582-special-positions-in-a-binary-matrix](https://github.com/KavyaBoga0304/LeetCode-Solutions/tree/master/1582-special-positions-in-a-binary-matrix) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/KavyaBoga0304/LeetCode-Solutions/tree/master/1863-sum-of-all-subset-xor-totals) |
 | [2643-row-with-maximum-ones](https://github.com/KavyaBoga0304/LeetCode-Solutions/tree/master/2643-row-with-maximum-ones) |
+| [2661-first-completely-painted-row-or-column](https://github.com/KavyaBoga0304/LeetCode-Solutions/tree/master/2661-first-completely-painted-row-or-column) |
 | [3688-bitwise-or-of-even-numbers-in-an-array](https://github.com/KavyaBoga0304/LeetCode-Solutions/tree/master/3688-bitwise-or-of-even-numbers-in-an-array) |
 ## Binary Search
 |  |
@@ -34,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1572-matrix-diagonal-sum](https://github.com/KavyaBoga0304/LeetCode-Solutions/tree/master/1572-matrix-diagonal-sum) |
 | [1582-special-positions-in-a-binary-matrix](https://github.com/KavyaBoga0304/LeetCode-Solutions/tree/master/1582-special-positions-in-a-binary-matrix) |
 | [2643-row-with-maximum-ones](https://github.com/KavyaBoga0304/LeetCode-Solutions/tree/master/2643-row-with-maximum-ones) |
+| [2661-first-completely-painted-row-or-column](https://github.com/KavyaBoga0304/LeetCode-Solutions/tree/master/2661-first-completely-painted-row-or-column) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -106,6 +108,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0141-linked-list-cycle](https://github.com/KavyaBoga0304/LeetCode-Solutions/tree/master/0141-linked-list-cycle) |
 | [0389-find-the-difference](https://github.com/KavyaBoga0304/LeetCode-Solutions/tree/master/0389-find-the-difference) |
 | [0645-set-mismatch](https://github.com/KavyaBoga0304/LeetCode-Solutions/tree/master/0645-set-mismatch) |
+| [2661-first-completely-painted-row-or-column](https://github.com/KavyaBoga0304/LeetCode-Solutions/tree/master/2661-first-completely-painted-row-or-column) |
 ## Sorting
 |  |
 | ------- |
