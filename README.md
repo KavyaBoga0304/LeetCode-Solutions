@@ -63,6 +63,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0029-divide-two-integers](https://github.com/KavyaBoga0304/LeetCode-Solutions/tree/master/0029-divide-two-integers) |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/KavyaBoga0304/LeetCode-Solutions/tree/master/0405-convert-a-number-to-hexadecimal) |
+| [0445-add-two-numbers-ii](https://github.com/KavyaBoga0304/LeetCode-Solutions/tree/master/0445-add-two-numbers-ii) |
 | [0477-total-hamming-distance](https://github.com/KavyaBoga0304/LeetCode-Solutions/tree/master/0477-total-hamming-distance) |
 | [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/KavyaBoga0304/LeetCode-Solutions/tree/master/0762-prime-number-of-set-bits-in-binary-representation) |
 | [1252-cells-with-odd-values-in-a-matrix](https://github.com/KavyaBoga0304/LeetCode-Solutions/tree/master/1252-cells-with-odd-values-in-a-matrix) |
@@ -137,11 +138,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0148-sort-list](https://github.com/KavyaBoga0304/LeetCode-Solutions/tree/master/0148-sort-list) |
 | [0234-palindrome-linked-list](https://github.com/KavyaBoga0304/LeetCode-Solutions/tree/master/0234-palindrome-linked-list) |
 | [0237-delete-node-in-a-linked-list](https://github.com/KavyaBoga0304/LeetCode-Solutions/tree/master/0237-delete-node-in-a-linked-list) |
+| [0445-add-two-numbers-ii](https://github.com/KavyaBoga0304/LeetCode-Solutions/tree/master/0445-add-two-numbers-ii) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/KavyaBoga0304/LeetCode-Solutions/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 ## Stack
 |  |
 | ------- |
 | [0234-palindrome-linked-list](https://github.com/KavyaBoga0304/LeetCode-Solutions/tree/master/0234-palindrome-linked-list) |
+| [0445-add-two-numbers-ii](https://github.com/KavyaBoga0304/LeetCode-Solutions/tree/master/0445-add-two-numbers-ii) |
 ## Recursion
 |  |
 | ------- |
