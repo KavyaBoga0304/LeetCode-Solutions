@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0078-subsets](https://github.com/KavyaBoga0304/LeetCode-Solutions/tree/master/0078-subsets) |
 | [0209-minimum-size-subarray-sum](https://github.com/KavyaBoga0304/LeetCode-Solutions/tree/master/0209-minimum-size-subarray-sum) |
 | [0240-search-a-2d-matrix-ii](https://github.com/KavyaBoga0304/LeetCode-Solutions/tree/master/0240-search-a-2d-matrix-ii) |
 | [0260-single-number-iii](https://github.com/KavyaBoga0304/LeetCode-Solutions/tree/master/0260-single-number-iii) |
@@ -43,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0029-divide-two-integers](https://github.com/KavyaBoga0304/LeetCode-Solutions/tree/master/0029-divide-two-integers) |
+| [0078-subsets](https://github.com/KavyaBoga0304/LeetCode-Solutions/tree/master/0078-subsets) |
 | [0190-reverse-bits](https://github.com/KavyaBoga0304/LeetCode-Solutions/tree/master/0190-reverse-bits) |
 | [0260-single-number-iii](https://github.com/KavyaBoga0304/LeetCode-Solutions/tree/master/0260-single-number-iii) |
 | [0338-counting-bits](https://github.com/KavyaBoga0304/LeetCode-Solutions/tree/master/0338-counting-bits) |
@@ -85,6 +87,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Backtracking
 |  |
 | ------- |
+| [0078-subsets](https://github.com/KavyaBoga0304/LeetCode-Solutions/tree/master/0078-subsets) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/KavyaBoga0304/LeetCode-Solutions/tree/master/1863-sum-of-all-subset-xor-totals) |
 ## Combinatorics
 |  |
