@@ -159,6 +159,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 |  |
 | ------- |
+| [0155-min-stack](https://github.com/KavyaBoga0304/LeetCode-Solutions/tree/master/0155-min-stack) |
 | [0234-palindrome-linked-list](https://github.com/KavyaBoga0304/LeetCode-Solutions/tree/master/0234-palindrome-linked-list) |
 | [0445-add-two-numbers-ii](https://github.com/KavyaBoga0304/LeetCode-Solutions/tree/master/0445-add-two-numbers-ii) |
 | [1472-design-browser-history](https://github.com/KavyaBoga0304/LeetCode-Solutions/tree/master/1472-design-browser-history) |
@@ -193,6 +194,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Design
 |  |
 | ------- |
+| [0155-min-stack](https://github.com/KavyaBoga0304/LeetCode-Solutions/tree/master/0155-min-stack) |
 | [1472-design-browser-history](https://github.com/KavyaBoga0304/LeetCode-Solutions/tree/master/1472-design-browser-history) |
 ## Doubly-Linked List
 |  |
