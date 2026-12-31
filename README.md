@@ -71,6 +71,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0029-divide-two-integers](https://github.com/KavyaBoga0304/LeetCode-Solutions/tree/master/0029-divide-two-integers) |
+| [0060-permutation-sequence](https://github.com/KavyaBoga0304/LeetCode-Solutions/tree/master/0060-permutation-sequence) |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/KavyaBoga0304/LeetCode-Solutions/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [0445-add-two-numbers-ii](https://github.com/KavyaBoga0304/LeetCode-Solutions/tree/master/0445-add-two-numbers-ii) |
 | [0477-total-hamming-distance](https://github.com/KavyaBoga0304/LeetCode-Solutions/tree/master/0477-total-hamming-distance) |
@@ -168,6 +169,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0024-swap-nodes-in-pairs](https://github.com/KavyaBoga0304/LeetCode-Solutions/tree/master/0024-swap-nodes-in-pairs) |
+| [0060-permutation-sequence](https://github.com/KavyaBoga0304/LeetCode-Solutions/tree/master/0060-permutation-sequence) |
 | [0234-palindrome-linked-list](https://github.com/KavyaBoga0304/LeetCode-Solutions/tree/master/0234-palindrome-linked-list) |
 | [2487-remove-nodes-from-linked-list](https://github.com/KavyaBoga0304/LeetCode-Solutions/tree/master/2487-remove-nodes-from-linked-list) |
 ## Floyd's Cycle Finding Algorithm
