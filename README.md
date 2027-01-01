@@ -72,6 +72,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0029-divide-two-integers](https://github.com/KavyaBoga0304/LeetCode-Solutions/tree/master/0029-divide-two-integers) |
 | [0060-permutation-sequence](https://github.com/KavyaBoga0304/LeetCode-Solutions/tree/master/0060-permutation-sequence) |
+| [0070-climbing-stairs](https://github.com/KavyaBoga0304/LeetCode-Solutions/tree/master/0070-climbing-stairs) |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/KavyaBoga0304/LeetCode-Solutions/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [0445-add-two-numbers-ii](https://github.com/KavyaBoga0304/LeetCode-Solutions/tree/master/0445-add-two-numbers-ii) |
 | [0477-total-hamming-distance](https://github.com/KavyaBoga0304/LeetCode-Solutions/tree/master/0477-total-hamming-distance) |
@@ -84,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0070-climbing-stairs](https://github.com/KavyaBoga0304/LeetCode-Solutions/tree/master/0070-climbing-stairs) |
 | [0338-counting-bits](https://github.com/KavyaBoga0304/LeetCode-Solutions/tree/master/0338-counting-bits) |
 ## String
 |  |
@@ -214,4 +216,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0037-sudoku-solver](https://github.com/KavyaBoga0304/LeetCode-Solutions/tree/master/0037-sudoku-solver) |
+## Memoization
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/KavyaBoga0304/LeetCode-Solutions/tree/master/0070-climbing-stairs) |
 <!---LeetCode Topics End-->
